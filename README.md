@@ -138,7 +138,7 @@ Compatibility update 1.6.5: Tested up to WordPress 7.1.3.
 
 ## Sponsors
 
-**Post Update Email Notifier** is free because two companies keep the lights on. Full disclosure: Jim runs both of them. Look closely and you'll spot the same heart in each logo. ❤️🔧
+**Post Update Email Notifier** is free because two companies keep the lights on.
 
 <table>
   <tr>
