@@ -146,7 +146,7 @@ Compatibility update 1.6.5: Tested up to WordPress 7.1.3.
       <a href="https://tvcnet.com/"><img alt="TVCNet" src=".github/sponsors/tvcnet.png" width="180"></a>
     </td>
     <td valign="middle">
-      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Where your website lives.</b> One of the highest-rated WordPress and cPanel web hosting companies in North America since 1997.<br>
+      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Hosting with a human on the other end.</b> One of North America's highest-rated WordPress and cPanel hosting companies, at it since 1997.<br>
       “Human Support for Human Professionals”<br><br>
       <b>Why TVCNet?</b><br>
       cPanel hosting with LiteSpeed<br>
