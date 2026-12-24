@@ -150,7 +150,7 @@ Compatibility update 1.6.5: Tested up to WordPress 7.1.3.
       “Human Support for Human Professionals”<br><br>
       <b>Why TVCNet?</b><br>
       cPanel hosting with LiteSpeed<br>
-      Daily malware scanning<br>
+      WordPress experts<br>
       Free website migration and backup restoration<br>
       24/7 support<br><br>
       📬 Your update emails are only as dependable as the server behind them.<br><br>
