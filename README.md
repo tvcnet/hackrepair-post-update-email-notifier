@@ -135,3 +135,40 @@ GPLv2. See the [GNU General Public License v2.0](https://www.gnu.org/licenses/ol
 See the **Changelog** section of [readme.txt](readme.txt).
 
 Compatibility update 1.6.5: Tested up to WordPress 7.1.3.
+
+## Sponsors
+
+**Post Update Email Notifier** is free because two companies keep the lights on. Full disclosure: Jim runs both of them. Look closely and you'll spot the same heart in each logo. ❤️🔧
+
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://tvcnet.com/"><img alt="TVCNet" src=".github/sponsors/tvcnet.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Where your website lives.</b> Privately owned web hosting and website security since 1997.<br><br>
+      <b>Why TVCNet?</b><br>
+      cPanel hosting with LiteSpeed<br>
+      Daily malware scanning<br>
+      Free website migration and backup restoration<br>
+      24/7 support<br><br>
+      📬 Your update emails are only as dependable as the server behind them.<br><br>
+      <a href="https://tvcnet.com/"><b>Visit TVCNet →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://hackrepair.com/"><img alt="HackRepair.com" src=".github/sponsors/hackrepair.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://hackrepair.com/"><b>HackRepair.com</b></a>: <b>Who you call when it gets hacked.</b> WordPress hack repair and malware removal by Jim Walker, The Hack Repair Guy.<br><br>
+      <b>Why HackRepair.com?</b><br>
+      Most sites fixed in 2 hours<br>
+      Flat-fee pricing<br>
+      WordPress and plugin upgrades included<br>
+      A real person in San Diego<br><br>
+      🚨 Got a notice about an update nobody on your team made? Call for a <b>free website security review</b>: <b>(619) 479-6637</b><br><br>
+      <a href="https://hackrepair.com/"><b>Visit HackRepair.com →</b></a>
+    </td>
+  </tr>
+</table>
